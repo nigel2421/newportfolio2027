@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nigel Andahua — Curriculum Vitae (ATS &amp; PDF Generator)</title>
+  <meta name="description" content="Tailored ATS-friendly CV generator and printable PDF resume for Nigel Andahua.">
+  <link rel="icon" type="image/png" href="./assets/images/favicon.png">
+  <link rel="stylesheet" href="./assets/css/cv.css">
+</head>
+
+<body>
+  <header class="cv-toolbar" aria-label="CV customization controls">
+    <div class="toolbar-inner">
+      <div class="toolbar-left">
+        <a href="./index.html" class="toolbar-back">← Back to Portfolio</a>
+        <div class="preset-tabs" role="tablist" aria-label="Tailor CV focus">
+          <button type="button" class="preset-btn is-active" role="tab" aria-selected="true" data-preset="full">Full Executive CV</button>
+          <button type="button" class="preset-btn" role="tab" aria-selected="false" data-preset="web">Web &amp; Systems</button>
+          <button type="button" class="preset-btn" role="tab" aria-selected="false" data-preset="ops">Ops &amp; Automation</button>
+          <button type="button" class="preset-btn" role="tab" aria-selected="false" data-preset="marketing">Growth &amp; PM</button>
+        </div>
+      </div>
+
+      <div class="toolbar-right">
+        <label class="compact-check">
+          <input type="checkbox" id="compact-toggle">
+          <span>1-Page Compact</span>
+        </label>
+        <a href="./assets/docs/Nigel-Andahua-CV.pdf" download="Nigel-Andahua-CV.pdf" class="tool-btn tool-btn-secondary">Download PDF Copy</a>
+        <button type="button" class="tool-btn tool-btn-primary" id="print-cv-btn">Save / Print as PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="cv-page-wrap">
+    <article class="cv-sheet" id="cv-sheet" aria-label="Printable Curriculum Vitae">
+      <header class="cv-header">
+        <div>
+          <h1 id="cv-name">Nigel Andahua</h1>
+          <p class="cv-headline" id="cv-headline"></p>
+        </div>
+        <ul class="cv-contact" id="cv-contact"></ul>
+      </header>
+
+      <section class="cv-section">
+        <h2>Professional Summary</h2>
+        <p id="cv-summary"></p>
+      </section>
+
+      <section class="cv-section">
+        <h2>Core Capabilities &amp; Technical Stack</h2>
+        <div class="cv-skills" id="cv-skills"></div>
+      </section>
+
+      <section class="cv-section">
+        <h2>Experience</h2>
+        <div class="cv-list" id="cv-experience"></div>
+      </section>
+
+      <section class="cv-section">
+        <h2>Selected Projects &amp; Systems Shipped</h2>
+        <ul class="cv-projects" id="cv-projects"></ul>
+      </section>
+
+      <section class="cv-section">
+        <h2>Education &amp; Credentials</h2>
+        <div class="cv-edu-list" id="cv-education"></div>
+      </section>
+    </article>
+  </main>
+
+  <script src="./assets/js/portfolio-data.js" defer></script>
+  <script src="./assets/js/cv.js" defer></script>
+</body>
+
+</html>

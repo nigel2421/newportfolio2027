@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nigel Andahua — Web &amp; Systems Developer, Digital Operations &amp; Growth</title>
+  <meta name="description" content="Nigel Andahua builds full-stack web platforms, automates business operations and CRMs, runs growth marketing engines, and leads technical delivery from Nairobi, Kenya.">
+  <meta name="author" content="Nigel Andahua">
+  <meta name="google" content="notranslate">
+  <meta name="theme-color" content="#0b0f19">
+
+  <meta property="og:title" content="Nigel Andahua — Build, Automate &amp; Scale">
+  <meta property="og:description" content="Full-Stack Web &amp; Systems Development, Digital Operations &amp; Automation, Growth Marketing, and Technical Project Management.">
+  <meta property="og:type" content="website">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-icon-180x180.png">
+  <link rel="icon" type="image/png" href="./assets/images/favicon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./assets/css/portfolio.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- 1. Sticky Navbar -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Nigel Andahua Home">
+        <span class="brand-mark" aria-hidden="true">NA</span>
+        <span class="brand-text">Nigel Andahua</span>
+      </a>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="#pillars" class="nav-link">Pillars</a></li>
+          <li><a href="#work" class="nav-link">Selected Work</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Switch to light theme"
+          title="Toggle color theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a href="#contact" class="btn btn-primary btn-sm header-cta" data-intent-jump="project">Work With Me</a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-controls="mobile-drawer"
+          aria-expanded="false"
+          aria-label="Open navigation menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <div class="container mobile-drawer-inner">
+        <a href="#pillars" class="mobile-link">Pillars</a>
+        <a href="#work" class="mobile-link">Selected Work</a>
+        <a href="#experience" class="mobile-link">Experience</a>
+        <a href="#about" class="mobile-link">About</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+        <a href="#contact" class="btn btn-primary mobile-cta" data-intent-jump="project">Work With Me</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 2. Hero Section -->
+    <section class="hero section" aria-labelledby="hero-title">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badges">
+            <span class="greeting-pill" aria-live="polite">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span id="greeting-rotator">Hello — I'm Nigel</span>
+            </span>
+            <span class="location-pill">Nairobi, Kenya · Open to Roles &amp; Projects</span>
+          </div>
+
+          <h1 class="hero-title" id="hero-title">
+            I build the software, automate the operations, and run the growth engines that scale businesses.
+          </h1>
+
+          <p class="hero-pillar-line">
+            <span class="pillar-prefix">Core focus:</span>
+            <span class="pillar-rotator" id="pillar-rotator" aria-live="polite">Full-Stack Web &amp; Systems Development</span>
+          </p>
+
+          <p class="hero-summary">
+            Combining ALX-trained software engineering with hands-on digital operations, marketing execution, and hospitality-grade service discipline to ship systems that actually work in the real world.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#work" class="btn btn-primary">
+              <span>Explore My Work</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="./assets/docs/Nigel-Andahua-CV.pdf" class="btn btn-secondary" download="Nigel-Andahua-CV.pdf">
+              <span>Download CV (PDF)</span>
+            </a>
+            <a href="./cv.html" class="btn btn-ghost">
+              <span>Tailor / Print CV</span>
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-panel" aria-label="Execution snapshot">
+          <div class="panel-header">
+            <span class="panel-kicker">Unified Operator Profile</span>
+            <span class="panel-tag">4 Pillars · 1 Execution Loop</span>
+          </div>
+
+          <ul class="operator-list">
+            <li>
+              <button type="button" class="operator-item" data-pillar-link="web">
+                <span class="op-index">01</span>
+                <span class="op-copy">
+                  <strong>Web &amp; Systems</strong>
+                  <small>Django, React, M-Pesa, Biometrics &amp; APIs</small>
+                </span>
+                <span class="op-arrow" aria-hidden="true">↗</span>
+              </button>
+            </li>
+            <li>
+              <button type="button" class="operator-item" data-pillar-link="ops">
+                <span class="op-index">02</span>
+                <span class="op-copy">
+                  <strong>Ops &amp; Automation</strong>
+                  <small>Zoho CRM, WhatsApp bots, ADMS &amp; workflows</small>
+                </span>
+                <span class="op-arrow" aria-hidden="true">↗</span>
+              </button>
+            </li>
+            <li>
+              <button type="button" class="operator-item" data-pillar-link="marketing">
+                <span class="op-index">03</span>
+                <span class="op-copy">
+                  <strong>Growth &amp; Marketing</strong>
+                  <small>WordPress funnels, SEO, brand &amp; campaigns</small>
+                </span>
+                <span class="op-arrow" aria-hidden="true">↗</span>
+              </button>
+            </li>
+            <li>
+              <button type="button" class="operator-item" data-pillar-link="product">
+                <span class="op-index">04</span>
+                <span class="op-copy">
+                  <strong>Product &amp; Delivery</strong>
+                  <small>Property, election &amp; commerce launches</small>
+                </span>
+                <span class="op-arrow" aria-hidden="true">↗</span>
+              </button>
+            </li>
+          </ul>
+
+          <div class="panel-metrics">
+            <div class="metric-cell">
+              <span class="metric-value">2020–2026</span>
+              <span class="metric-label">Tech, Ops &amp; Growth</span>
+            </div>
+            <div class="metric-cell">
+              <span class="metric-value">13+ Builds</span>
+              <span class="metric-label">Web, CRM &amp; Integrations</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 3. What I Do (4-Pillar Bento Grid) -->
+    <section class="section" id="pillars" aria-labelledby="pillars-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">What I Do</span>
+          <h2 class="section-title" id="pillars-title">Four pillars designed to take ideas from blueprint to revenue</h2>
+          <p class="section-subtitle">Select any pillar to inspect matching projects, systems, and case studies below.</p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card" data-pillar-card="web">
+            <div class="bento-top">
+              <span class="bento-num">01</span>
+              <div class="bento-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+            </div>
+            <h3>Full-Stack Web &amp; Systems Development</h3>
+            <p>Custom web platforms, responsive storefronts, and reliable integrations engineered for speed and real business transactions.</p>
+            <ul class="bento-bullets">
+              <li>Django, React, &amp; custom CMS builds</li>
+              <li>M-Pesa, CRM &amp; webhook API integrations</li>
+              <li>Cloud &amp; cPanel production deployments</li>
+            </ul>
+            <button type="button" class="bento-action" data-filter-target="web">
+              <span>See related work</span>
+              <span aria-hidden="true">→</span>
+            </button>
+          </article>
+
+          <article class="bento-card" data-pillar-card="ops">
+            <div class="bento-top">
+              <span class="bento-num">02</span>
+              <div class="bento-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+                  <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+                  <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+                  <path d="M10 6.5h4M17.5 10v4M6.5 10v7.5h7.5"></path>
+                </svg>
+              </div>
+            </div>
+            <h3>Digital Operations &amp; Process Automation</h3>
+            <p>Connecting disconnected spreadsheets, CRMs, and databases so teams spend time on customers instead of manual data entry.</p>
+            <ul class="bento-bullets">
+              <li>CRM architecture &amp; Zoho pipeline design</li>
+              <li>Structured data handling &amp; archive systems</li>
+              <li>Workflow automation &amp; internal tooling</li>
+            </ul>
+            <button type="button" class="bento-action" data-filter-target="ops">
+              <span>See related work</span>
+              <span aria-hidden="true">→</span>
+            </button>
+          </article>
+
+          <article class="bento-card" data-pillar-card="marketing">
+            <div class="bento-top">
+              <span class="bento-num">03</span>
+              <div class="bento-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 3v18h18"></path>
+                  <path d="m19 9-5 5-4-4-3 3"></path>
+                </svg>
+              </div>
+            </div>
+            <h3>Growth &amp; Digital Marketing</h3>
+            <p>Full-funnel brand positioning and acquisition campaigns built to turn traffic into qualified leads and paying customers.</p>
+            <ul class="bento-bullets">
+              <li>Paid acquisition &amp; social media strategy</li>
+              <li>SEO foundations &amp; content systems</li>
+              <li>Conversion-focused landing pages &amp; analytics</li>
+            </ul>
+            <button type="button" class="bento-action" data-filter-target="marketing">
+              <span>See related work</span>
+              <span aria-hidden="true">→</span>
+            </button>
+          </article>
+
+          <article class="bento-card" data-pillar-card="product">
+            <div class="bento-top">
+              <span class="bento-num">04</span>
+              <div class="bento-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 11l3 3L22 4"></path>
+                  <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+                </svg>
+              </div>
+            </div>
+            <h3>Technical Project &amp; Product Management</h3>
+            <p>End-to-end delivery bridging business stakeholders, designers, and engineers from initial scope to launch and iteration.</p>
+            <ul class="bento-bullets">
+              <li>Requirements scoping &amp; sprint roadmaps</li>
+              <li>Vendor, developer &amp; cross-team coordination</li>
+              <li>QA testing, launch readiness &amp; iteration</li>
+            </ul>
+            <button type="button" class="bento-action" data-filter-target="product">
+              <span>See related work</span>
+              <span aria-hidden="true">→</span>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Selected Work & Case Studies -->
+    <section class="section section-alt" id="work" aria-labelledby="work-title">
+      <div class="container">
+        <div class="section-header work-header">
+          <div>
+            <span class="section-eyebrow">Selected Work</span>
+            <h2 class="section-title" id="work-title">Kazi Safi — Proof across code, operations &amp; growth</h2>
+            <p class="section-subtitle">Filter by capability to explore 2025–2026 systems, bots, e-commerce builds, and earlier milestones.</p>
+          </div>
+          <div class="filter-status" id="filter-status" aria-live="polite">Showing 6 of 13 projects</div>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter projects by pillar">
+          <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All (13)</button>
+          <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Web &amp; Systems</button>
+          <button type="button" class="filter-btn" data-filter="ops" aria-pressed="false">Ops &amp; Automation</button>
+          <button type="button" class="filter-btn" data-filter="marketing" aria-pressed="false">Marketing &amp; Brand</button>
+          <button type="button" class="filter-btn" data-filter="product" aria-pressed="false">Product / PM</button>
+        </div>
+
+        <div class="case-grid" id="case-grid"></div>
+
+        <div class="work-expand-wrap" id="work-expand-wrap">
+          <button type="button" class="btn btn-secondary" id="work-expand-btn" aria-expanded="false">
+            Show all 13 projects
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Career & Impact Snapshot -->
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Career &amp; Credentials</span>
+          <h2 class="section-title" id="experience-title">Cross-functional execution backed by formal engineering &amp; service training</h2>
+        </div>
+
+        <div class="career-layout">
+          <div class="timeline-col">
+            <h3 class="subsection-heading">Experience Timeline</h3>
+            <ol class="timeline">
+              <li class="timeline-item">
+                <div class="timeline-meta">2025 – 2026 · Marketing, CRM &amp; Tech Operations</div>
+                <h4>Marketing &amp; Operations Executive — Soil Merchants Ltd</h4>
+                <p>Managed the company's digital tech landscape—connecting inbound marketing leads directly into Zoho CRM pipelines, updating and maintaining the WordPress site, and building conversion-focused campaign landing pages.</p>
+              </li>
+
+              <li class="timeline-item">
+                <div class="timeline-meta">2025 – 2026 · Full-Stack Systems, Integrations &amp; Automation</div>
+                <h4>Web Developer &amp; Systems Integrator — Eracov, Motion Fitness, Apexwave, Kuratech &amp; Commerce Builds</h4>
+                <p>Built Eracov Properties' end-to-end property management system with M-Pesa reconciliation and WhatsApp/Google Workspace gateways; integrated Motion Fitness biometric scanners via ADMS &amp; local bridge; created the Apexwave WhatsApp technician ticketing bot; and shipped Kuratech election management, Wemisi, Los Tres Macarons, and Business Matters.</p>
+              </li>
+
+              <li class="timeline-item">
+                <div class="timeline-meta">2024 · E-Commerce &amp; Client Delivery</div>
+                <h4>Project Manager — AnyDuka Commerce Limited &amp; Independent Web Builds</h4>
+                <p>Managed the end-to-end e-commerce delivery lifecycle at AnyDuka while designing and launching production websites for Wakala Real Estate and Ela Creatives.</p>
+              </li>
+
+              <li class="timeline-item">
+                <div class="timeline-meta">2023 · Civic &amp; Cultural Data Systems</div>
+                <h4>Archive Data Handler &amp; Web Developer — Book Bunk</h4>
+                <p>Structured, cleaned, and organized archival records and contributed web development supporting Nairobi's public library restoration work.</p>
+              </li>
+
+              <li class="timeline-item">
+                <div class="timeline-meta">2020 – 2024 · Digital Growth &amp; Product</div>
+                <h4>Web Development, Project Management &amp; Digital Marketing — Darasa Impact Ltd</h4>
+                <p>Led website development, technical project coordination, marketing strategy, social media campaigns, and content systems across a four-year span.</p>
+              </li>
+
+              <li class="timeline-item">
+                <div class="timeline-meta">2016 – 2019 · Hospitality &amp; Large-Scale Logistics</div>
+                <h4>Operations &amp; Guest Services Foundation — SKÅL World Congress, Sarova Mara &amp; Mombasa</h4>
+                <p>Managed delegate transfers for the 79th SKÅL World Congress in Mombasa (2018) and completed hospitality operations roles at Sarova Mara Game Camp (2019), Golden Palm Breeze Hotel (2019), Domino's Mombasa (2017–2019), and Lafarge Eco-Systems / Haller Park (2016).</p>
+              </li>
+            </ol>
+          </div>
+
+          <aside class="credentials-col" aria-label="Education and credentials">
+            <h3 class="subsection-heading">Education &amp; Training</h3>
+
+            <div class="credential-card">
+              <span class="credential-date">Aug 2022 – 2023</span>
+              <h4>ALX Africa Software Engineering Program</h4>
+              <p class="credential-org">Africa Leadership Academy &amp; Africa Leadership University</p>
+              <p class="credential-desc">Intensive full-stack software engineering training covering systems programming, backend/frontend architecture, databases, and collaborative delivery.</p>
+            </div>
+
+            <div class="credential-card">
+              <span class="credential-date">2022</span>
+              <h4>BSc in Hospitality &amp; Tourism Management</h4>
+              <p class="credential-org">Kenyatta University · Tourism Option</p>
+              <p class="credential-desc">Graduated with Second Class Honours (Upper Division). Built strong foundations in service operations, guest experience, and logistics management.</p>
+            </div>
+
+            <div class="credential-card">
+              <span class="credential-date">2014</span>
+              <h4>Kenya Certificate of Secondary Education (K.C.S.E.)</h4>
+              <p class="credential-org">Kamagut High School</p>
+              <p class="credential-desc">Completed secondary education with a Mean Grade of C+ (Plus).</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. About & Tech/Tool Stack -->
+    <section class="section section-alt" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-portrait-wrap">
+            <div class="portrait-frame">
+              <img src="./assets/images/Nigel.png" alt="Portrait of Nigel Andahua" loading="lazy">
+            </div>
+            <div class="portrait-caption">
+              <span class="caption-name">Nigel Andahua</span>
+              <span class="caption-role">Nairobi, Kenya · Systems, Ops &amp; Growth</span>
+            </div>
+          </div>
+
+          <div class="about-content">
+            <span class="section-eyebrow">About Me</span>
+            <h2 class="section-title" id="about-title">Hospitality-trained empathy meets full-stack systems thinking</h2>
+            <p>
+              My career started in Tourism &amp; Hospitality Management—coordinating live delegate logistics at the 79th SKÅL World Congress and working inside high-paced service teams at Sarova Mara and Mombasa. That environment taught me that technology only matters when it makes the human experience smoother and faster.
+            </p>
+            <p>
+              After completing my BSc at Kenyatta University and graduating from the ALX Africa Software Engineering program, I combined software engineering with digital operations, project management, and growth marketing. Whether I'm shipping a web platform, wiring up a CRM workflow, or running acquisition campaigns, I focus on clarity, ownership, and measurable execution.
+            </p>
+
+            <div class="stack-section">
+              <h3 class="stack-heading">Core Stack &amp; Tools</h3>
+              <div class="stack-groups">
+                <div class="stack-group">
+                  <h4>Dev &amp; Cloud</h4>
+                  <div class="stack-pills">
+                    <span>Python / Django</span>
+                    <span>JavaScript / React</span>
+                    <span>HTML5 &amp; CSS3</span>
+                    <span>WordPress / CMS</span>
+                    <span>M-Pesa Reconciliation</span>
+                    <span>Biometric ADMS &amp; Bridges</span>
+                    <span>WhatsApp Bots &amp; Gateways</span>
+                    <span>Google Workspace APIs</span>
+                    <span>Git / GitHub Pages</span>
+                    <span>cPanel &amp; Cloud</span>
+                  </div>
+                </div>
+
+                <div class="stack-group">
+                  <h4>CRM &amp; Ops</h4>
+                  <div class="stack-pills">
+                    <span>Zoho CRM Pipelines</span>
+                    <span>Workflow Automation</span>
+                    <span>Property &amp; Election Systems</span>
+                    <span>Data Modeling &amp; QA</span>
+                    <span>Internal Tooling</span>
+                    <span>Project Scoping</span>
+                  </div>
+                </div>
+
+                <div class="stack-group">
+                  <h4>Marketing &amp; Analytics</h4>
+                  <div class="stack-pills">
+                    <span>Paid Acquisition</span>
+                    <span>Campaign Landing Pages</span>
+                    <span>SEO &amp; Content Systems</span>
+                    <span>Flipbooks / Publishing</span>
+                    <span>Brand Strategy</span>
+                    <span>Conversion Analytics</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Smart Contact Section -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-shell">
+          <div class="contact-info">
+            <span class="section-eyebrow">Contact</span>
+            <h2 class="section-title" id="contact-title">Hit me up — tu fanye kazi.</h2>
+            <p class="contact-lead">
+              Choose what brings you here on the right to tailor your inquiry, or reach out directly via email, WhatsApp, or LinkedIn.
+            </p>
+
+            <ul class="direct-list">
+              <li>
+                <span class="direct-label">Email</span>
+                <div class="direct-value-row">
+                  <a href="mailto:nigel2421@gmail.com">nigel2421@gmail.com</a>
+                  <button type="button" class="copy-btn" id="copy-email-btn" data-email="nigel2421@gmail.com">Copy</button>
+                </div>
+                <span class="direct-sub">Alt: <a href="mailto:nigel2421@yahoo.com">nigel2421@yahoo.com</a></span>
+              </li>
+              <li>
+                <span class="direct-label">Phone / WhatsApp</span>
+                <a href="https://wa.me/254720016343" target="_blank" rel="noopener noreferrer">+254 720 016343</a>
+              </li>
+              <li>
+                <span class="direct-label">Location</span>
+                <span>Nairobi, Kenya (Remote &amp; On-site)</span>
+              </li>
+            </ul>
+
+            <div class="social-row" aria-label="Social and CV links">
+              <a href="https://www.linkedin.com/in/nigelandahua/" target="_blank" rel="noopener noreferrer" class="social-chip">LinkedIn ↗</a>
+              <a href="https://x.com/nigel_andahua" target="_blank" rel="noopener noreferrer" class="social-chip">X / Twitter ↗</a>
+              <a href="https://www.facebook.com/signor.nigel" target="_blank" rel="noopener noreferrer" class="social-chip">Facebook ↗</a>
+              <a href="./assets/docs/Nigel-Andahua-CV.pdf" download="Nigel-Andahua-CV.pdf" class="social-chip social-chip-accent">Download CV (PDF) ↓</a>
+              <a href="./cv.html" class="social-chip">Customize CV ↗</a>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="intent-tabs" role="tablist" aria-label="Select your inquiry intent">
+              <button type="button" class="intent-tab is-active" role="tab" aria-selected="true" data-intent="hiring">Hiring for a Role</button>
+              <button type="button" class="intent-tab" role="tab" aria-selected="false" data-intent="project">Starting a Project</button>
+              <button type="button" class="intent-tab" role="tab" aria-selected="false" data-intent="consulting">Consulting / Ops Audit</button>
+            </div>
+
+            <p class="intent-hint" id="intent-hint">
+              Looking for a full-time or contract Web Developer, Operations Specialist, Growth Marketer, or Technical PM? Pre-fill your role details or request my latest CV below.
+            </p>
+
+            <form class="smart-form" id="smart-contact-form" novalidate>
+              <div class="form-row">
+                <div class="field-group">
+                  <label for="contact-name">Your Name</label>
+                  <input type="text" id="contact-name" name="name" placeholder="e.g. Jane Mwangi" required>
+                </div>
+                <div class="field-group">
+                  <label for="contact-org" id="label-org">Company / Team</label>
+                  <input type="text" id="contact-org" name="org" placeholder="e.g. Acme Africa">
+                </div>
+              </div>
+
+              <div class="field-group">
+                <label for="contact-focus" id="label-focus">Role Title &amp; Work Mode</label>
+                <input type="text" id="contact-focus" name="focus" placeholder="e.g. Full-Stack Developer / Technical PM (Remote or Nairobi)">
+              </div>
+
+              <div class="field-group">
+                <label for="contact-message" id="label-message">Notes / What you'd like to discuss</label>
+                <textarea id="contact-message" name="message" rows="4" placeholder="Share the role link, team context, or request my latest PDF CV..."></textarea>
+              </div>
+
+              <div class="form-actions">
+                <a href="mailto:nigel2421@gmail.com?subject=Role%20Inquiry%20%E2%80%94%20Nigel%20Andahua" class="btn btn-primary" id="email-action-btn">
+                  <span id="email-action-text">Send Role Inquiry / Request CV</span>
+                </a>
+                <a href="https://wa.me/254720016343" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" id="whatsapp-action-btn">
+                  <span>Chat on WhatsApp</span>
+                </a>
+              </div>
+              <p class="form-footnote" id="form-footnote">Opens your email client or WhatsApp with your details pre-filled—no form black holes.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="current-year">2026</span> Nigel Andahua · Nairobi, Kenya</p>
+      <div class="footer-links">
+        <a href="#pillars">Pillars</a>
+        <a href="#work">Selected Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./assets/js/portfolio-data.js" defer></script>
+  <script src="./assets/js/portfolio.js" defer></script>
+</body>
+
+</html>
